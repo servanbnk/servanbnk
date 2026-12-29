@@ -1,6 +1,6 @@
 # Hi there, I'm Servan Benek! 👋
 
-I am a **Software Engineer**, passionate about building practical, scalable software solutions across **Full-Stack Web Development**, **Mobile Applications**, and **AI / Deep Learning**.
+I am a **Software Engineer** and the **Founder of [Z08 Corp](https://z08corp.com/)**, passionate about building practical, scalable software solutions across **Full-Stack Web Development**, **Mobile Applications**, and **AI / Deep Learning**.
 
 I enjoy turning real-world problems into production-ready digital products — from agricultural AI assistants to cultural web platforms and enterprise systems. 🚀
 
@@ -10,7 +10,7 @@ I enjoy turning real-world problems into production-ready digital products — f
 
 - 🌱 **Tarım Cep:** An AI-powered digital agriculture assistant mobile app for field & parcel tracking, agricultural weather, market prices, and AI-based plant disease diagnosis.
 - 🎬 **[Urfa Belgesel Film Festivali](https://urfabelgesel.org/):** Official web platform for the Urfa Documentary Film Festival, featuring festival programs, jury info, and digital publication archives.
-- 🚀 **[Z08 Corp](https://z08corp.com/):** Building end-to-end digital products with the **Z08 Corp** team — including cross-platform mobile apps, custom web & e-commerce platforms, cloud POS / ERP systems, and AI integrations.
+- 🚀 **[Z08 Corp](https://z08corp.com/) (Founder):** Leading the **Z08 Corp** team to build end-to-end digital products — including cross-platform mobile apps, custom web & e-commerce platforms, cloud POS / ERP systems, and AI integrations.
 
 ---
 
@@ -19,6 +19,7 @@ I enjoy turning real-world problems into production-ready digital products — f
 **Languages:**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -30,10 +31,8 @@ I enjoy turning real-world problems into production-ready digital products — f
 
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 
 **Database & Tools:**
