@@ -46,15 +46,6 @@ I enjoy turning real-world problems into production-ready digital products — f
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=servanbnk&show_icons=true&theme=tokyonight" alt="Servan Benek's GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=servanbnk&layout=compact&theme=tokyonight" alt="Top Languages" height="170" />
-</p>
-
----
-
 ### 📫 Connect with Me
 
 - **LinkedIn:** [linkedin.com/in/servanbenek](https://www.linkedin.com/in/servanbenek/)
