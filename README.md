@@ -8,7 +8,7 @@ I enjoy turning real-world problems into production-ready digital products — f
 
 ### 🔭 What I'm Working On
 
-- 🌱 **Tarım Cep:** An AI-powered digital agriculture assistant mobile app for field & parcel tracking, agricultural weather, market prices, and AI-based plant disease diagnosis.
+- 🌱 **[Tarım Cep](https://tarimcep.z08corp.com/):** An AI-powered digital agriculture assistant mobile app for field & parcel tracking, agricultural weather, market prices, and AI-based plant disease diagnosis.
 - 🎬 **[Urfa Belgesel Film Festivali](https://urfabelgesel.org/):** Official web platform for the Urfa Documentary Film Festival, featuring festival programs, jury info, and digital publication archives.
 - 🚀 **[Z08 Corp](https://z08corp.com/) (Founder):** Leading the **Z08 Corp** team to build end-to-end digital products — including cross-platform mobile apps, custom web & e-commerce platforms, cloud POS / ERP systems, and AI integrations.
 
@@ -47,7 +47,7 @@ I enjoy turning real-world problems into production-ready digital products — f
 
 ### 📫 Connect with Me
 
-- **LinkedIn:** [linkedin.com/in/servanbenek](https://www.linkedin.com/in/servanbenek/)
-- **Web / Team:** [z08corp.com](https://z08corp.com/)
-- **Email:** [servan.benek123@gmail.com](mailto:servan.benek123@gmail.com)
-- **GitHub:** [github.com/servanbnk](https://github.com/servanbnk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/servanbenek/)
+[![Z08 Corp](https://img.shields.io/badge/Z08%20Corp-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://z08corp.com/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:servan.benek123@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/servanbnk)
